@@ -14,7 +14,6 @@
     <remove-project name="platform/external/libvpx" />
     <remove-project name="platform/external/libwebm" />
     <remove-project name="platform/external/libchrome" />
-    <remove-project name="LineageOS/android_external_libncurses" />
     <remove-project name="platform/external/libxml2" />
     <remove-project name="platform/external/scrypt" />
     <remove-project name="android_external_sqlite" />
@@ -81,9 +80,6 @@
 
     <!-- Include libmicrohttpd for TWRP -->
     <project name="android_external_libmicrohttpd" path="external/libmicrohttpd" remote="twrp-16.0" revision="twrp-16.0" />
-
-    <!-- Include external/libncurses for bash and nano support -->
-    <project path="external/libncurses" name="android_external_libncurses" remote="twrp-16.0" revision="twrp-16.0"/>
 
     <!-- Include se_omapi for TWRP -->
     <project name="android_se_omapi" path="external/se_omapi" remote="twrp-16.0" revision="twrp-16.0" />
